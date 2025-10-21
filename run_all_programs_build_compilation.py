@@ -13,10 +13,10 @@ def save_songs_we_have_used(song):
 # load in data
 def get_list_from_files():
     global song_directory
-    f = open(song_directory+'songs_used.txt', 'r')
+    f = open(song_directory+'songs_used.txt', 'r', encoding='utf-8', errors='ignore')
     set_of_songs_we_have_used = set(f.read().split('\n'))
 
-    f = open(song_directory+'songs.txt', 'r')
+    f = open(song_directory+'songs.txt', 'r', encoding='utf-8', errors='ignore')
     songs = (f.read().split('\n'))
     return songs, set_of_songs_we_have_used
 

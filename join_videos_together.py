@@ -1,4 +1,4 @@
-from moviepy.editor import *
+from moviepy import VideoFileClip, concatenate_videoclips, CompositeVideoClip
 import os
 import random
 

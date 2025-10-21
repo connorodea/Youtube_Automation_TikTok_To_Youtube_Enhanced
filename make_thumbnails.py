@@ -1,7 +1,7 @@
 import os
 import random
 from PIL import Image
-from moviepy.editor import *
+from moviepy import VideoFileClip
 import os
 import random
 
